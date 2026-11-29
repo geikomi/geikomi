@@ -289,11 +289,14 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 ☆ fandom & ship discourse. I'm so tired of ship discourse. Even the back and forth conversations between antis and pro/darkshippers are annoying. I’ve heard the exact same takes over 20 times, and I just don’t want to see them anymore. This also includes complaining nonstop about harmless headcanon, sona, oc, aus or ships “making no sense/is cringe” or trying to police what other people enjoy. Who cares? Let other ponies do what they like.
 
 
+ queer discourse 
+
+
 ☆ riddler & fans from batman 2022 [ IWEC  unless we friends.]
 
 
 
-ꗞ —  Drama. I’m no interested in any online argument. Do not drag me into one. I’ll also not going check "call-out" posts. I find call-out posts stupid and pointless. While I understand that exposing genuinely bad behavior is important since public figures aren't always good people, most call-out posts are just absolute bullshit. I already expect some people to be bad, but these posts usually focus on stupid things and just turn into a bunch of petty gossip, or people arguing over a minor disagreement, etc, etc. Showing their username and everything while claiming "do not harass this person." Is just a poor excuse. 
+ꗞ —  Drama. I’m no interested in any online argument. Do not drag me into one. I’ll also not going check "call-out" posts. I find call-out posts stupid and pointless. While I understand that exposing genuinely bad behavior is important since public figures aren't always good people, most call-out posts are just absolute bullshit. I already expect some people to b, but these posts usually focus on stupid things and just turn into a bunch of petty gossip, or people arguing over a minor disagreement, etc, etc. Showing their username and everything while claiming "do not harass this person." Is just a poor excuse. 
 I have also noticed that most call-out culture can't handle serious topics anyway. I stay away from drama as much as possible and rarely get involved. I always prefer to look at both sides of an issue to form my own opinion before making up my mind. That's all.
 
 
@@ -311,7 +314,7 @@ I have also noticed that most call-out culture can't handle serious topics anywa
 ☆ Making fun of mental health terms. Like triggers, or anything. That includes systems 
 
  
-☆ People who have problems with friends, unless they have done something uncomfortable/upset someone. Do not drag me down into my friends petty situations out of the blue. I'm not responsible for my friends actions or anyone else. If they ever do something seriously harmful, let me know.
+☆ People who have problems with friends, unless they have done something uncomfortable/upset someone. Do not drag me down into my friends petty situations out of the blue. I'm not responsible for my friends actions or anyone else. Unless  they do something seriously harmful.
 
 
 </details>
@@ -354,7 +357,6 @@ ____________
 
 ☆ This is not targeted at close friends! If you’re friends with anyone who has caused me major problems in the past, I will likely avoid you. It’s nothing personal against you, but I’m just not comfortable befriending people who still hang out with them. Yes? I do not view any of my ex friends as enemies.
 
-☆ anti-alterhumans that includes anti-fictionkin
 
 ☆ ppl who has "systems " in their dni list. Even obsessed of fakeclaiming or making fun of them. Don’t give me excuses;-;
 
@@ -362,11 +364,9 @@ ____________
 ☆ Ppl who has same name as my former friends. I feel petty sorry😞
 
  
-☆ Thats all. 
-I'm going to block whoever I want. 
-I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
+☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
 
-I rarely block doubles
+I rarely block doubles 
 
    
 </details>
@@ -392,8 +392,6 @@ Most of terms are in main pronouncc I’m only comfortable to share with people 
 ☆ If I am being too much or overshare and if you don’t like that let me know! I also change my intro most of time bec im bored or maybe I said too much.😭
 
 
-★ I don’t act like my chronological age due to trauma and disability.
-
 ★  If my typing or vibe makes you think I’m younger. I'm not. I’m just terrible with grammar, social cues, and some things are hard for me. Please do not baby me. Just treat me like an adult and be patient if I misunderstand something.
 
 
@@ -401,18 +399,13 @@ Most of terms are in main pronouncc I’m only comfortable to share with people 
 ★ I sometimes make unfunny childish jokes with my close friends. Like, idk.
 
 
-☆ I'm not much a trend hopper person, so don't expect me to keep up with every new slang or trend once a week.
+☆ I'm not much a trend hopper person, so don't expect me to keep up with every new slang or trend once a week
 
 
 ★ I'm pretty open-minded, so my perspective changes from time to time. 👍
 
 
-𐂂 — Please bear in mind that I have dyslexia, Dysgraphia, and dyscalculia. 
-Very fun. My main problems are basic spelling, poor grammar, counting, reading time, and list goes on...Please don’t be upset with me.
-I only allow close friends, like Erik and Frances, to poke fun of my typos. I trust them n I know they don't mean any harm.
-
-
-☆  I have no problem with anyone talking about ships that involves my kintypes or my yumes, like rarepairs, crossover, popular or anything like that. as long as yall don’t force it on me. I’m fine with ppl bringing about some ships I dislikes. Do what you like, I don't own any of these characters!
+𐂂  - I have no problem with anyone talking about ships that involves my kintypes or my yumes, like rarepairs, crossover, popular or anything like that. as long as yall don’t force it on me. I’m fine with ppl bringing about some ships I dislikes. Do what you like, I don't own any of these characters!
 
  
 ꗞ — Im aware that I am a weirdo.
