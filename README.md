@@ -189,6 +189,8 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 REST ; semi-active & inactive. ;
 
+★ Ask goldie anything comic
+
 ★ Rescue bots/Transformers
 
 ★ arcane
