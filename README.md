@@ -581,6 +581,8 @@ fictotypes ;
 
 ☆ Noli [ Forsaken ] HIGH — kintwins? unsure
 
+★ Gambit . medium — kintwins? sure
+
 ☆  Doom slayer . ID - kintwins? DNI
   
 ★ Michael de santa . Fullkin/ID — kintwins? ask
@@ -593,6 +595,8 @@ fictotypes ;
 ★ dr. john watson low — kintwins? IDC INT
 
 ★ Brusha [ Dandys world ] . high — kintwins? INT
+
+★ Quicksliver . fullfic — kintwins? DNI 
 
 ★ Scott malkinson [ SP ] medium — kintwins? INT
 
