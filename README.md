@@ -81,7 +81,7 @@ int or C*H for shipping. I don’t mind at all!
  [art gallery](https://ang3lcakeart.straw.page)
 ⠀ ⠀ ⠀⠀ ⠀ 
 
-⠀⠀ ⠀ ꗞ⠀—  ⠀my malewife, barry! ok?<img src="https://github.com/bat-z/bat-z/blob/937cb482e5424c9f26ac785be7c556931907792f/Untitled312_20260804234048.png" width="30%">⠀⠀
+⠀⠀ ⠀ ꗞ⠀—  ⠀my malewife, barry! ok?<img src="https://github.com/bat-z/bat-z/blob/937cb482e5424c9f26ac785be7c556931907792f/Untitled312_20260804234048.png" width="30%">⠀⠀I also love Ted kord and Maxwell Lord, but my focus or fixation is mostly on Barry allen.
 
 $${\color{#BA90C6} \ ╚═══*.··.☽✧ ✦ ✧☾.·.*═══╝   \ }$$
 
