@@ -215,7 +215,7 @@ __________
 
 ACTIVE ; 
 
-★ DC comics [+ Green lantern series, Green lantern animated, Justice league animated, Batman 2004, The flas, Arrowverse and more.]
+★ DC comics [+ Lantern series, Green lantern animated, Justice league animated, Batman 2004, The flas, Arrowverse and more.]
 
 ★ Transformers [Love comics, but mostly into cyberverse, transformers prime, G1 , Beast wars, Earthspark , Rescue bots , and transformers animated. ]
 
