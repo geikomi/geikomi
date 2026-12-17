@@ -10,6 +10,24 @@
 $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/j}$$
 
 
+<details>
+<summary>CHANGE MY MIND. THIS MY DNI LOST TRSUT ME !</summary>
+
+☆ Dni if you yumes over 100k its not my business, but it triggers me :/// likr bro they dont want you
+
+ dni if you mind your business 
+
+ dni if you’re human
+
+ dni if you have dni list.
+
+dni if you like any characters
+
+   
+</details>
+
+
+
 ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀ <img src="https://komarev.com/ghpvc/?username=USERNAME&label=𐂯&color=522546">
 
 $${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
@@ -350,7 +368,6 @@ ____
 <summary>DNI MAY NOT WORK BUT I WONT BEFRIEND/WILL BLOCK/AND IGNORE !</summary>
 
 
-
 ⠀ ⠀ ⠀ ꗞ —  My boundaries may seem ridiculous to some, but they mostly come from bad past experiences. I decided to make them because im tired by repeated situations. Please respect them. I do not expect you to change for my comfort, but I do ask for respect. It is my own responsibility to avoid interacting with people I dislike.
 
 ____________
@@ -365,7 +382,6 @@ ____________
 ☆ ppl who has "systems " in their dni list. Even obsessed of fakeclaiming or making fun of them. Don’t give me excuses;-;
 
 
-☆ Ppl who has same name as my former friends. I feel petty sorry😞
 
  
 ☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
