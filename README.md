@@ -10,7 +10,7 @@
 $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/j}$$
 
 
-Just turned 19 sobs
+Just turned 19 sobs my readme so messy and im lazy to remake
 
 <details>
 <summary>CHANGE MY MIND. THIS MY DNI LOST TRSUT ME !</summary>
@@ -28,6 +28,7 @@ dni if your github name is his-inquiries
  dni if you have dni list.
 
 dni if you like any characters
+
 dni if yoy ship opmtius prime with anyone. hes my son like 
 
 dni if your favorite character is bumblebee or any basic transformer characters
