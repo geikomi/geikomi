@@ -512,6 +512,8 @@ fictotypes ;
 
 ☆  Booster gold . HIGH - kintwins? DNI
 
+★ Soundwave fullfic — kintwins? asks! 
+
 ★ Stan marsh IRL/ID/COPINGLINK — kintwins? Sure!
 
 ★ optimus prime fullfic — kintwins? asks unless friends 
