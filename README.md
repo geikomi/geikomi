@@ -15,6 +15,10 @@ $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/
 
 ☆ Dni if you yumes over 100k characters its not my business, but it triggers me soo bad. :/// likr bro they dont want you. yakk not canon stop cheatinf
 
+
+dni if your github name is shw1enholmes
+
+
  dni if you mind your business 
 
  dni if you’re human
