@@ -103,7 +103,7 @@ I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilo
    ⠀ <img 
        src="https://github.com/pilot-z/pilot-z/blob/026836c3978b60a21a78495c6eb15d9226c7e737/Untitled393_20261023152828.png" width="9%"> — Diagnosed with ADHD & Autism lvl 2. POC
 
- ⠀ ⠀ 𐂂⠀ —- ⠀Introverted ⠀⠀
+ ⠀ ⠀ 𐂂⠀ —- ⠀Introverted . My social anxiety is bad too.⠀⠀
  
 ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ <img src="https://github.com/pilot-z/pilot-z/blob/cdddddf6588e16e5213d7e6895a0e6060a6567bf/0F6A6417-5C79-45E8-9027-F728583D7E75.gif" width="9%">ISTP 9w1 !<img src="https://github.com/pilot-z/pilot-z/blob/b506f26d90e90ef2bd6f6300ace039fa7c131ece/627322C3-EF57-47AF-B1D9-0880496984F0.gif" width="9%">
 ⠀
