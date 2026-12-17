@@ -10,6 +10,8 @@
 $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/j}$$
 
 
+Just turned 19 sobs
+
 <details>
 <summary>CHANGE MY MIND. THIS MY DNI LOST TRSUT ME !</summary>
 
