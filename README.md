@@ -329,8 +329,6 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 ☆ I don't really like large crowds. Also, if it's a large group, I usually walk away.
 
 
-
-
 ☆ grouping transpecies to radqueers
 
 
