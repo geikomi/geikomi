@@ -223,7 +223,7 @@ ACTIVE ;
 
 ★ Villainous
 
-★ Marvel
+★ Marvel comics [Not huge fan of MCU.]
 
 ★ GTA5[Only story mode. Only comfortable to int with 18+ fans.]
 
