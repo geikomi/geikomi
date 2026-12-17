@@ -35,6 +35,8 @@ dni if you ship unless canon
 dni if you like jetfire
 
 dni if u like same characters as me
+
+dni if you dont thjnk IDW comics isar the goat
    
 </details>
 
