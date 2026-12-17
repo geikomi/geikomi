@@ -193,7 +193,7 @@ __________
 
 ★ flims/series; The flash CW, green arrow CW ,  ghostbusters , RoboCop, Real steel, Teen wolf, Stranger things , Umbrella Academy, good omen , and more.
 
-★ animated; Peanuts , Monster high , Monster house , Nightmare before Christmas, Batman 2004, Green lantern animated, transformers Cyberverse , Earthspark, Beast wars, Transformers prime & animated, inside out, villainous, Disenchantment, South park , My Adventures with Superman, bob’s burgers, Gravity falls, Moral Orel, The wild robot, the brave and the bold, Haunted hotel, futurama, creature commandos, kipo and the age of wonderbeast, Bee and PuppyCat , any dc & marvel series/movies , aqua teen hunger force and more.
+★ animated; Peanuts , Monster high , Monster house , Nightmare before Christmas, Batman 2004, Green lantern animated, transformers Cyberverse , Earthspark, Beast war , Transformers prime & animated, inside out, villainous, Disenchantment, South park , My Adventures with Superman, bob’s burgers, Gravity falls, Moral Orel, The wild robot, the brave and the bold, Haunted hotel, futurama, creature commandos, kipo and the age of wonderbeast, Bee and PuppyCat , any dc & marvel series/movies , aqua teen hunger force and more.
 
 ★ games? lego , deltarune , south park , mortal combat , fnaf , cooking mama,  minecraft , fortnite , red dead redemption 2 , animal james , my singing monsters , the walking dead , god of war , GTA , my little pony magic princess , animal corssing , roblox[ work at pizza place , Bakers Valley , color or die , natural disaster , fuzzy horizons , animal hospital , dandys world, and more.) and more.
 
@@ -215,7 +215,7 @@ __________
 
 ACTIVE ; 
 
-★ DC comics [+ Lantern series, Green lantern animated, Justice league animated, Batman 2004, The flas, Arrowverse and more.]
+★ DC comics [+ Lantern series, Green lantern animated, Justice league animated, Batman 2004, The flash, Arrowverse and more.]
 
 ★ Transformers [Love comics, but mostly into cyberverse, transformers prime, G1 , Beast wars, Earthspark , Rescue bots , and transformers animated. ]
 
