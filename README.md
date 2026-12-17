@@ -817,6 +817,44 @@ Other alterhumans;
 [ extra ]
 
  </details>
+
+ <details>
+<summary> L/O !</summary>
+
+platonic  ;
+
+$${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
+
+
+☆ Kyle Broflovski
+
+
+___________________
+
+
+Familial 
+
+$${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
+
+☆ Bumblebee [ transformers ]
+
+
+_________________
+ROMANTIC F / O  
+
+$${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
+
+☆  Barry Allen
+
+☆ Ted kord
+
+☆ Maxwell Lord
+
+☆ Galactus
+
+
+
+</details>
 <details>
 <summary>Random fanarts , edits + offical I lik </summary>
 
