@@ -10,7 +10,7 @@
 $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/j}$$
 
 
-Just turned 19 sobs my readme so messy and im lazy to remake
+Just turned 19 sobs I swaer times going fast. My readme so messy and im lazy to remake
 
 <details>
 <summary>CHANGE MY MIND. THIS MY DNI LOST TRSUT ME !</summary>
