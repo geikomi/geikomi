@@ -320,7 +320,11 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 ☆ I don't really like large crowds. Also, if it's a large group, I usually walk away.
 
-☆ ppl who lied about their ages.
+
+
+
+☆ grouping transpecies to radqueers
+
 
 ☆ fandom & ship discourse. I'm so tired of ship discourse. Even the back and forth conversations between antis and pro/darkshippers are annoying. I’ve heard the exact same takes over 20 times, and I just don’t want to see them anymore. This also includes complaining nonstop about harmless headcanon, sona, oc, aus or ships “making no sense/is cringe” or trying to police what other people enjoy. Who cares? Let other ponies do what they like.
 
@@ -334,6 +338,7 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 ꗞ —  Drama. I’m no interested in any online argument. Do not drag me into one. I’ll also not going check "call-out" posts. I find call-out posts stupid and pointless. While I understand that exposing genuinely bad behavior is important since public figures aren't always good people, most call-out posts are just absolute bullshit. I already expect some people to b, but these posts usually focus on stupid things and just turn into a bunch of petty gossip, or people arguing over a minor disagreement, etc, etc. Showing their username and everything while claiming "do not harass this person." Is just a poor excuse. 
 I have also noticed that most call-out culture can't handle serious topics anyway. I stay away from drama as much as possible and rarely get involved. I always prefer to look at both sides of an issue to form my own opinion before making up my mind. That's all.
+
 
 
 ☆ I dislike the terms "yaoi" and "fujoshi." If you want to label yourself that way, go for it! It's your choice, but it’s just not my thing. While I do enjoy exploring queer relationships EVEN in fiction, I just prefer that people not use those labels on me or the media I engage with.
@@ -366,14 +371,15 @@ Not target to friends and mutuals!
 
 ____
 
+
+
+☆ Users who has ridiculous dni list
+
+
+Fandom. Only in ponytown ;
+☆ Transformers and South park fanbase IWEC unless friends.
+
 ☆ Famdom ; Invincible , Dandy’s world , Hetalia , Eddsworld Rick & mory, DC fans[Mostly Jason Todd/Batfam. yall stll allow to int!
-
-
-☆ South park fans IWC
-
-
-☆ Style , Kyman , Creek, Dickbabs , Jayroy, & Damijon shippers[ Yall still allow to int]
-
 
 
 </details>
