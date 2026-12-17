@@ -405,7 +405,7 @@ ____________
 ☆ Those who break their own boundaries. "Dni"
 
 
-☆ This is not targeted at close friends! If you’re friends with anyone who has caused me major problems in the past, I will likely avoid you. It’s nothing personal against you, but I’m just not comfortable befriending people who still hang out with them. Yes? I do not view any of my ex friends as enemies.
+☆ This is not targeted at close friends! If you’re friends with anyone who has caused major problems in the past[Unless we've talked it out.],I will likely avoid you. It’s nothing personal against you, but I’m just not comfortable befriending people who still hang out with them. Yes? I do not view any of my ex friends as enemies.
 
 
 ☆ ppl who has "systems " in their dni list. Even obsessed of fakeclaiming or making fun of them. Don’t give me excuses;-;
