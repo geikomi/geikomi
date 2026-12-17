@@ -25,12 +25,16 @@ dni if you like any characters
 dni if yoy ship opmtius prime with anyone. hes my son like 
 
 dni if your favorite character is bumblebee or any basic transformer characters
+
 dni if you dont have dni list
-dni if you dont have same opinions as me.
+
+dni if you dont dhare same opinions as me.
+
 dni if you ship unless canon
 
 dni if you like jetfire
 
+dni if u like same characters as me
    
 </details>
 
