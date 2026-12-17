@@ -215,7 +215,9 @@ __________
 
 ACTIVE ; 
 
-★ DC
+★ DC comics
+
+★ Transformers [Love comics, but mostly into cyberverse, transformers prime, G1 , Beast wars, Earthspark , Rescue bots , and transformers animated. ]
 
 ★ South Park(Only comfortable to int with 18+ fans.), also AUs like Spirit park and Gravity falls.
 
@@ -230,8 +232,6 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 REST ; semi-active & inactive. ;
 
 ★ Ask goldie anything comic
-
-★ Rescue bots/Transformers
 
 ★ arcane
 
@@ -512,6 +512,8 @@ fictotypes ;
 
 ☆  Booster gold . HIGH - kintwins? DNI
 
+Blurr — HIGH . kintwins? asks!
+
 ★ Soundwave fullfic — kintwins? asks! 
 
 ★ Stan marsh IRL/ID/COPINGLINK — kintwins? Sure!
@@ -523,6 +525,15 @@ fictotypes ;
 ★ Skywarp [Transformers] HIGH - kintwins? Ask
 
 ★ Bulleye [ Marvel ] HIGH - kintwins? ask unless friends
+
+Thundercracker [transformers] HIGH — kintwins? Ask
+
+
+★ Tailgate [ Transformers ] medium — kintwins? IDC
+
+
+★  bludgeon [ Transformers : cyberverse ] medium — kintwins? I dont care INT
+
 
 ★ Stan marsh [Spirit Park/SP AU] HIGH — kintwins? int! If they do exist;-;
 
