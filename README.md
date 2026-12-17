@@ -13,7 +13,7 @@ $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/
 <details>
 <summary>CHANGE MY MIND. THIS MY DNI LOST TRSUT ME !</summary>
 
-☆ Dni if you yumes over 100k its not my business, but it triggers me :/// likr bro they dont want you
+☆ Dni if you yumes over 100k characters its not my business, but it triggers me soo bad. :/// likr bro they dont want you. yakk not canon stop cheatinf
 
  dni if you mind your business 
 
@@ -24,10 +24,12 @@ $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/
 dni if you like any characters
 dni if yoy ship opmtius prime with anyone. hes my son like 
 
-dni if your favorite character is bumblebee 
+dni if your favorite character is bumblebee or any basic transformer characters
 dni if you dont have dni list
 dni if you dont have same opinions as me.
 dni if you ship unless canon
+
+dni if you like jetfire
 
    
 </details>
