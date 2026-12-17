@@ -16,7 +16,7 @@ $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/
 ☆ Dni if you yumes over 100k characters its not my business, but it triggers me soo bad. :/// likr bro they dont want you. yakk not canon stop cheatinf
 
 
-dni if your github name is shw1enholmes
+dni if your github name is his-inquiries
 
 
  dni if you mind your business 
@@ -92,6 +92,8 @@ you can call me Hal / Harold or other names I like. ; Stanley / Stan , Rae or So
 I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilot-z/blob/78a66d938056b18746a706fffdc17a58baa6f42e/Untitled391_20261023144121.png" width="9%"><img src="https://github.com/pilot-z/pilot-z/blob/3281430fb8e59e91510494b35513512fae105a29/90A47D0A-995C-4236-A769-3FC4BA531F2E.gif" width="10%">
  
  ⠀<img src="https://github.com/pilot-z/pilot-z/blob/9b62aeb626a25b2f93cf99f4365c7057eada31db/IMG_5337.jpeg" width="9%">𐂂⠀-  other names ; Aster, Azrael, Kyle , Thorne , reo , jon , or Ghoul.
+
+ nickname ; mou
 
 ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀ $${\color{#60C1E5}⠀\ adult[18-20]}$$   
  ⠀ ⠀ ⠀ ⠀<img src="https://github.com/pilot-z/pilot-z/blob/f76e83295be1e342447ff96a7c28c32fe966b515/Untitled393_20261023152847.png" width="20%"><img src="https://github.com/pilot-z/pilot-z/blob/12e393dcb26507eeb25748ed809bd1d1688a4f95/Untitled392_20261023152534.png" width="20%">
