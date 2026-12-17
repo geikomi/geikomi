@@ -559,6 +559,8 @@ Thundercracker [transformers] HIGH — kintwins? Ask
 
 ★ Funky Monkey medium [ TBH ] — kintwins? INT
 
+★ Prowl  [ Transformers ] medium — kintwins? IDC
+
 ☆ Dean [ SPN ] low — kintwins? DNIUF
 
 ★ Dogday copinglink — kintwins? INT
@@ -570,6 +572,8 @@ Thundercracker [transformers] HIGH — kintwins? Ask
 ★ Posh pine [ TBH ] low — kintwins? INT
 
 ☆ Candy [ FNAF fangame ] high — kintwins? unsure
+
+★ Jazz  [ transformers ] medium — kintwins? INT!
 
 ★ Nedd-bear [ FNAF ] low — kintwins? INT
 
@@ -842,6 +846,7 @@ $${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 ☆ Kyle Broflovski
 
+☆ Rodimus Prime
 
 ___________________
 
@@ -865,6 +870,10 @@ $${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 ☆ Maxwell Lord
 
 ☆ Galactus
+
+☆ Perceptor
+
+☆ Ultra magnus
 
 
 
