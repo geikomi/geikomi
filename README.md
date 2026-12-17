@@ -513,6 +513,8 @@ fictotypes ;
 
 ★ Stan marsh IRL/ID/COPINGLINK — kintwins? Sure!
 
+★ optimus prime fullfic — kintwins? asks unless friends 
+
 ★ silver surfer [ Marvel ] HIGH - kintwins? INT.
 
 ★ Skywarp [Transformers] HIGH - kintwins? Ask
@@ -520,6 +522,8 @@ fictotypes ;
 ★ Bulleye [ Marvel ] HIGH - kintwins? ask unless friends
 
 ★ Stan marsh [Spirit Park/SP AU] HIGH — kintwins? int! If they do exist;-;
+
+☆ Silver [ Sonic ] HIGH — kintwins? unsure
 
 ☆ Waxwell [ DW ] HIGH — kintwins? unsure
 
