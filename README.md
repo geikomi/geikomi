@@ -642,7 +642,7 @@ fictotypes ;
 
 ★ Brusha [ Dandys world ] . high — kintwins? INT
 
-★ Quicksliver . fullfic — kintwins? DNI 
+☆ Quicksliver . fullfic — kintwins? DNI 
 
 ★ Scott malkinson [ SP ] medium — kintwins? INT
 
@@ -656,9 +656,7 @@ fictotypes ;
 
 ★ Angel [ X-men ] . Fullfic - kintwins? ask!
 
-★ Craig tucker . HIGH — kintwins? IWEC unless friendsz
-
-☆ quicksliver . fullfic — kintwins? DNI
+★ Craig tucker . HIGH — kintwins? IWEC unless friends
 
 ☆ sherlock holmes .  fictionhearted — kintwins? DNIUF
 
