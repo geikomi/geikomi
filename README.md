@@ -12,41 +12,6 @@ $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/
 
 Just turned 19 sobs I swaer times going fast. My readme so messy and im lazy to remake
 
-<details>
-<summary>CHANGE MY MIND. THIS MY DNI LOST TRSUT ME !</summary>
-
-☆ Dni if you yumes over 100k characters its not my business, but it triggers me soo bad. :/// likr bro they dont want you. yakk not canon stop cheatinf
-
-
-dni if your github name is his-inquiries
-
-
- dni if you mind your business 
-
- dni if you’re human
-
- dni if you have dni list.
-
-dni if you like any characters
-
-dni if yoy ship opmtius prime with anyone. hes my son like 
-
-dni if your favorite character is bumblebee or any basic transformer characters
-
-dni if you dont have dni list
-
-dni if you dont dhare same opinions as me.
-
-dni if you ship unless canon
-
-dni if you like jetfire
-
-dni if u like same characters as me
-
-dni if you dont thjnk IDW comics isar the goat
-   
-</details>
-
 
 
 ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀ <img src="https://komarev.com/ghpvc/?username=USERNAME&label=𐂯&color=522546">
