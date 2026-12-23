@@ -102,7 +102,6 @@ Yk how some people believe they had past lives,or that their soul belongs to som
 
 𐂯 — I sometimes use the word “IRL. Not the 2020s version.
 
-𐂯 — I will ignore alterhumans who police other alterhumans over using the right terms ,identities, or for being different from them. Most of the time, there is a chance that those folks who are policing others are STILL new to the community and learned misinformation from TikTok or Discord lmao. Exclude others and trying to look valid ok ;-;
 ⠀⠀⠀⠀ ⠀ ⠀ </details>
 
 
