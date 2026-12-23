@@ -62,8 +62,6 @@ I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilo
  
  ⠀<img src="https://github.com/pilot-z/pilot-z/blob/9b62aeb626a25b2f93cf99f4365c7057eada31db/IMG_5337.jpeg" width="9%">𐂂⠀-  other names ; Aster, Azrael, Kyle , Thorne , reo , jon , or Ghoul.
 
- nickname ; mou
-
 ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀ $${\color{#60C1E5}⠀\ adult[18-20]}$$   
  ⠀ ⠀ ⠀ ⠀<img src="https://github.com/pilot-z/pilot-z/blob/f76e83295be1e342447ff96a7c28c32fe966b515/Untitled393_20261023152847.png" width="20%"><img src="https://github.com/pilot-z/pilot-z/blob/12e393dcb26507eeb25748ed809bd1d1688a4f95/Untitled392_20261023152534.png" width="20%">
     
