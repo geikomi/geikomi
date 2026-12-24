@@ -42,8 +42,7 @@ I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilo
  ⠀  ⠀ ⠀ ⠀⠀ ⠀𐂂 -- ⠀Furry, kemonomimi & alterhuman
 
        
-⠀⠀ ⠀ ⠀⠀Ships? If you're only here to 
-int or C*H for shipping. I don’t mind at all!
+⠀⠀ ⠀ ⠀⠀
 
 ⠀⠀ ⠀ ⠀ ⠀⠀𐂂⠀ --⠀  self taught artist
 ⠀⠀ ⠀ ⠀⠀  ⠀ 
