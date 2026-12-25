@@ -1,4 +1,4 @@
-immature adults in dni list? ;-; even if yall think its funny to send threats on children and their childish in.
+immature adults in dni list? ;-; even if yall think its funny to send threats on children and their “childish” interests.
 
 Anyway, I just turned 19 sobs. Time goes by so fast.
 
