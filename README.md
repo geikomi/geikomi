@@ -7,7 +7,7 @@ Anyway, I just turned 19 sobs. Time goes by so fast.
 $${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 
-$${\color{#FFEBD4} \ edit; \ UNDER \ 16 \ MAY \ ALLOW \ TO \ C+H \ BUT \ I’M \ NOT \ GOING \ ADD \ ANYONE \ UNLESS \ THEY \ ARE \ 16 \ AND \ OLDER.}$$ 
+$${\color{#FFEBD4} \ edit; \ UNDER \ 17 \ MAY \ ALLOW \ TO \ C+H \ BUT \ I’M \ NOT \ GOING \ ADD \ ANYONE \ UNLESS \ THEY \ ARE \ 17 \ AND \ OLDER.}$$ 
 ꗞ⠀— $${\color{#AD88C6} \ Everypony \ are \ allow \ to \ C*H, \ INT, \  or \ whisper \ me! \ dont \ be \ weird \ ok? }$$ $${\color{#E493B3}Feel \ free \ to \}$$ $${\color{#FFC6C6}int \ or \ C \ * \ H \ \ whatever \ I’m \ with \ friends \ or \ not. }$$ $${\color{#FFEBD4} \ I’m \ also \ pretty \ picky \ when \ it \ comes \ to \ making \ friends.}$$ 
 
 <img src="https://github.com/pilot-z/pilot-z/blob/89866ae92d498dd4e727d1342553cf5a627313de/IMG_5328.jpeg" width="30%"><img src="https://github.com/pilot-z/pilot-z/blob/2a529d97a74147e924dac3d60e4315a43530ba57/IMG_5334.jpeg" width="30%"><img src="https://github.com/geikomi/geikomi/blob/333706f518c514d0c43039772ca28f159c562478/IMG_6616.jpeg" width="30%">
