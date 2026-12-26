@@ -1,4 +1,4 @@
-immature adults in dni list? ;-; even if yall think its funny to send threats on minors and their “childish” interests like bfdi, dandys world, etc.
+immature adults in dni list? ;-; even if yall think its funny to send threats on minors over their “childish” interests like bfdi, dandys world, etc.
 
 Anyway, I just turned 19 sobs. Time goes by so fast.
 
