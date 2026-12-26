@@ -1,4 +1,4 @@
-  Just turned 19 sobs. Time flies by so fast.
+  Just turned 19 sobs. Time flies fast.
 
 ⠀ <img src="https://komarev.com/ghpvc/?username=USERNAME&label=𐂯&color=522546">
 
