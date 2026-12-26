@@ -1,6 +1,4 @@
-immature adults in dni list? ;-; even if yall think its funny to send threats on minors over their “childish” interests like bfdi, dandys world, etc.
-
-Anyway, I just turned 19 sobs. Time goes by so fast.
+  Just turned 19 sobs. Time goes by so fast.
 
 ⠀ <img src="https://komarev.com/ghpvc/?username=USERNAME&label=𐂯&color=522546">
 
