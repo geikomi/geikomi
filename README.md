@@ -82,7 +82,7 @@ ____________
 
  ☆ some ignorant and hypocrite users
 
-☆ You’re an adult who threats on minors even if their interest is corny.
+☆ you're an adult who threatens minors over corny interests
 
 
 ☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
