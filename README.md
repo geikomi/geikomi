@@ -84,7 +84,7 @@ ____________
 
 ☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
 
-☆ Note: I am uncomfortable around SOME kintwins, so I might avoid interacting for my own comfort. I don't block them just for being a double. Only if their actual behavior, actions, or vibes give me a reason to.
+☆ Note: I am uncomfortable around SOME kintwins, so I might avoid interacting for my own comfort. I don't block them just for having same kintype. Only if their actual behavior, actions, or vibes give me a reason to.
 
 
 
