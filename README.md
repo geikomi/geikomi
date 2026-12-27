@@ -58,5 +58,38 @@ I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilo
 
 ⠀⠀ ⠀ ꗞ⠀—  ⠀my malewife, barry! ok?<img src="https://github.com/bat-z/bat-z/blob/937cb482e5424c9f26ac785be7c556931907792f/Untitled312_20260804234048.png" width="30%">⠀⠀I also love Ted kord and Maxwell Lord, but my focus or fixation is mostly on Barry allen.
 
-$${\color{#BA90C6} \ ╚═══*.··.☽✧ ✦ ✧☾.·.*═══╝   \ }$$
+$${\color{#BA90C6} \ ╚═══*.··.☽✧ ✦ ✧☾.·.*═══╝   \ }$
+
+
+
+<details>
+<summary>DNI MAY NOT WORK BUT I WONT BEFRIEND/WILL BLOCK/AND IGNORE !</summary>
+
+
+⠀ ⠀ ⠀ ꗞ —  My boundaries may seem ridiculous to some, but they mostly come from bad past experiences. I decided to make them because im tired by repeated situations. Please respect them. I do not expect you to change for my comfort, but I do ask for respect. It is my own responsibility to avoid interacting with people I dislike.
+
+____________
+
+
+☆ This is not targeted at close friends! If you’re friends with anyone who has caused major problems in the past[Unless we've talked it out.],I will likely avoid you. It’s nothing personal against you, but I’m just not comfortable befriending people who still hang out with them. Yes? I do not view any of my ex friends as enemies.
+
+
+☆ ppl who has "systems " in their dni list. Even obsessed of fakeclaiming or making fun of them. Don’t give me excuses;-;
+
+☆ Treat adults who are disabled or mental ill as children or can’t consent even if it fiction
+
+ ☆ some hypocrite ponytown users
+
+
+☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
+
+☆ Note: I am uncomfortable around SOME doubles, so I might avoid interacting for my own comfort. I don't block them just for being a double. Only if their actual behavior, actions, or vibes give me a reason to.
+
+
+
+
+
+   
+</details>
+
 
