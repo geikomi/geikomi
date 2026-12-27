@@ -1,4 +1,4 @@
-South park , DC and Supernatural IWEC. Most of you are something else.
+South park , DC and Supernatural IWEC. Most of you are something else😭
   
   Still learning more about ponytown culture and their slangs.
   Very interesting? ;-;
