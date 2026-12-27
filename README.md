@@ -79,7 +79,7 @@ ____________
 
 ☆ Treat adults who are disabled or mental ill as children or can’t consent even if it fiction
 
- ☆ some ignorant and hypocrite ponytown users
+ ☆ some ignorant and hypocrite users
 
 
 ☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
