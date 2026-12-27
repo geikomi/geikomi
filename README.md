@@ -1,4 +1,4 @@
-MCU , South park , DC and Supernatural fans IWEC. Most of you are something else😭
+MCU , predaking(TFP), South park , DC and Supernatural fans IWEC. Most of you are something else😭
   
   Still learning more about ponytown culture and their slangs.
   Very interesting? ;-;
