@@ -1,6 +1,8 @@
-MCU , predaking(TFP), South park , DC and Supernatural fans IWEC. Most of you are something else😭
+— I only talk in party chat 
+
+— MCU , predaking(TFP), South park , DC and Supernatural fans IWEC. Most of you are something else😭
   
-  Still learning more about ponytown culture and their slangs.
+—  Still learning more about ponytown culture and their slangs.
   Very interesting? ;-;
   
   Just turned 19 sobs. Time flies fast.
