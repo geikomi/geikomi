@@ -1,4 +1,4 @@
-— I only talk in party chat 
+— I only chat in party chat with friends. Whisper is okay
 
 — MCU , predaking(TFP), South park , DC and Supernatural fans IWEC. Most of you are something else😭
   
