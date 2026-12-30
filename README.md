@@ -88,13 +88,15 @@ ____________
 ☆ you're an adult who threatens minors over corny interests
 
 
+
+
 ☆ I block freely! If I don't like your vibe, I'll probably avoid or block you shrugs. 
 
 ☆ Note: I am uncomfortable around SOME kintwins, so I might avoid interacting for my own comfort. I don't block them just for having same kintype. Only if their actual behavior, actions, or vibes give me a reason to.
 
 
 
-
+☆ not a DNI. ppl who still believe iris is a redhair. ppl who hate on black iris west
 
    
 </details>
