@@ -96,7 +96,9 @@ ____________
 
 
 
-☆ not a DNI. ppl who still believe iris is a redhair. ppl who hate on black iris west
+☆ not a DNI. ppl who still believe iris is a redhair.
+
+Fans who hate on black iris west
 
    
 </details>
