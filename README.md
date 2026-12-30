@@ -130,7 +130,7 @@ I’m not going to unblock anyone. Please stop bothering my friends. My friends 
 
 [@jimmy](https://github.com/jellybunni)
 
-<img width="550" height="50" alt="IMG_7716" src="https://github.com/user-attachments/assets/afb49972-9bba-461e-869d-c014f56b5e7f" />
+<img width="550" height="600" alt="IMG_7716" src="https://github.com/user-attachments/assets/afb49972-9bba-461e-869d-c014f56b5e7f" />
 
 
 
