@@ -579,15 +579,15 @@ Blurr — HIGH . kintwins? asks!
 
 ★ Dandy [ DW ] low — kintwin? INT
 
-★ Coal [ DW ] low — kintwins? INT
+★ Coal [ DW ] medium — kintwins? INT
 
 ★ Ribecca [ DW ] low — kintwins? INT
 
-☆ Sprout [ DW ] high — kintwins? DNIUF
+☆ Sprout [ DW ] low — kintwins? DNIUF
 
 ★ Flyte [ DW ] medium — kintwins? INT
 
-★ Astro [ DW ] mediul — kintwins? IWECUF
+★ Astro [ DW ] low — kintwins? IWECUF
 
 ★ Goob [ DW ] low — kintwins? INT
 
