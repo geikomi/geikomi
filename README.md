@@ -20,7 +20,7 @@ Just turned 19 sobs. Time flies fast.
 $${\color{#60C1E5} \ IƬƧ \ MΣ \ ƬΉΣ \ ЯΣΛᄂ \ ꛅꛎꚳ \ JꗞЯDΛП/j}$$
 
 
-Just turned 19 sobs I swaer times going fast. My readme so messy and im lazy to remake
+My readme so messy and im lazy to remake
 
 
 
