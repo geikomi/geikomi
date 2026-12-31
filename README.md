@@ -470,7 +470,7 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 
 <details>
-<summary>MAIN FICTOTYPES</summary>
+<summary> KINTYPES / ALTBEINGS </summary>
 
 
 I'm completely aware I don't own the character though!!🫡 I’m sorry if it a lot.
