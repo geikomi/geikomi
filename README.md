@@ -86,7 +86,7 @@ I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilo
 
  ⠀  ⠀ ⠀ ⠀⠀ ⠀𐂂 -- ⠀Furry, kemonomimi & alterhuman
 
-       ⠀ ⠀ ⠀⠀ 𐂂  — Mostly Hal jordan , Papa audacity, Stan Marsh, Jazz  , The Tick , Ted Kord , Scott summer , Guy Gardner , Prowl , Skyfire , Rodimus, Booster gold, Spiderman , Sabretooth, or  Eobard thawne. Thats all
+       ⠀ ⠀ ⠀⠀ 𐂂  — Mostly Hal jordan , Papa audacity, Stan Marsh, Jazz  , The Tick , Ted Kord , Scott summer , Guy Gardner , Prowl , Skyfire , Drift , Rodimus, Booster gold, Spiderman , Sabretooth, or  Eobard thawne. Thats all
 
 ⠀ ⠀ ⠀⠀
 
@@ -466,10 +466,10 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 
 <details>
-<summary>MAIN KINTYPES</summary>
+<summary>MAIN FICTOTYPES</summary>
 
 
-I'm completely aware I don't own the character though!!🫡
+I'm completely aware I don't own the character though!!🫡 I’m sorry if it a lot.
 
 Be warned; I’m not into some fandoms like Forsaken, any Roblox games[ Except animal hospital, Dolly's Factory , dandy’s world and Anomaly cafe.] , Creepypasta , Tankmen , Picos school ,Madness combat , Supernatural , Eddsworld, and more.
 
@@ -599,6 +599,8 @@ Blurr — HIGH . kintwins? asks!
 
 ★ Looey [ DW ] copinglink — kintwins? sure!
 
+★ Cyclonus [ Transformers ] ID — kintwins? sure
+
 ★ funtime freddy HIGH — kintwins? ask!
 
 ☆ Scott Mccall [ Teen wolf ] HIGH — kintwins? unsure
@@ -636,9 +638,13 @@ Blurr — HIGH . kintwins? asks!
 ★ Gambit . medium — kintwins? sure
 
 ☆  Doom slayer . ID - kintwins? DNI
+
+★ deadlock [ transformers ] HIGH — kintwins? INT
   
 ★ Michael de santa . Fullkin/ID — kintwins? ask
-  
+
+★ drift [ transformers ] HIGH — kintwins? INT
+
 ☆  Hal Jordan . IRL/copinglink - kintwins? DNI
  
 ☆ Kyle broflovski fullfic — kintwins? INT!
@@ -846,7 +852,7 @@ $${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 ☆ Magneto 
 
-☆
+☆ Optimus Prime 
 
 _________________
 ROMANTIC 
@@ -855,16 +861,25 @@ $${\color{#88304E} \ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 ☆  Barry Allen
 
-☆ Ted kord
+★ Ted kord
 
 ☆ Maxwell Lord
 
-☆ Galactus
+★ Galactus
 
 ☆ Perceptor
 
-☆ Ultra magnus
+★ Ultra magnus
 
+☆ Carol Ferris
+
+★ Oliver Queen
+
+☆ Dinah Lance
+
+★ Iris West
+
+☆ Shockwave
 
 
 </details>
