@@ -503,9 +503,8 @@ Blurr — HIGH . kintwins? asks!
 
 ★ silver surfer [ Marvel ] HIGH - kintwins? INT.
 
-☆ Rodimus [ Transformers ] HIGH — kintwins? Asks
+☆ Rodimus / Hotrod [ Transformers ] HIGH — kintwins? Asks
 
-★ Hotrod [ Transformers ] HIGH — kintwins? Asks
 
 ★ Skywarp [Transformers] HIGH - kintwins? Ask
 
