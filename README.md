@@ -118,6 +118,10 @@ Yk how some people believe they had past lives,or that their soul belongs to som
  <details> 
 ⠀⠀⠀ ⠀ <summary> REMINDER </summary>
 
+
+— I never interact with anyone unless if they’re a friend or some cool ponies I crowned. If a random user has blocked me. It’s not really my problem and no big deal. I prefer to respect boundaries and move on, that's all.
+
+
 ⠀⠀⠀⠀ ⠀ ⠀-- I don't comment on ata except with ⠀⠀ ⠀⠀some close friends. I mostly use VPN for safety lol. And if someone impersonating me made a comment on ata that isn't my friend, that is NOT me. Same with ppl copying my skins. I'm not worried of ppl copying me or their style are very familar as mine since i dont own them. I just worry about them using it in weird ways.
 
 I’m not going to unblock anyone. Please stop bothering my friends. My friends and I don’t owe you any explanation.
