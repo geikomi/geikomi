@@ -158,6 +158,8 @@ $${\color{#B5BAFF} \ ┄  ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ ┄ \  }$$
 
 ☆ I don't really like large crowds. Also, if it's a large group, I usually walk away.
 
+☆ Folks misusing the word “antisocial.” If you just don't like talking to people or prefer being alone, the word you're looking for is asocial. Antisocial is a serious personality disorder, not just being introverted or shy. I see a ton of people calling themselves antisocial or slapping it on their DNI list without knowing the actual meaning.
+
 ☆  Demonizing disorders even harmful ones. You can't just pick and choose which ones are valid.
 
 ☆  folks who claimed they supported victims unless they aren’t perfect.
