@@ -86,7 +86,7 @@ I am fine with nicknames and kin-names.<img src="https://github.com/pilot-z/pilo
 
  ⠀  ⠀ ⠀ ⠀⠀ ⠀𐂂 -- ⠀Furry, kemonomimi & alterhuman
 
-       ⠀ ⠀ ⠀⠀ 𐂂  — Mostly Hal jordan , Papa audacity, Stan Marsh, Jazz  , The Tick , Ted Kord , Scott summer , Guy Gardner , Prowl , Skyfire , Drift , Rodimus, Booster gold, Spiderman , Sabretooth, or  Eobard thawne. Thats all
+       ⠀ ⠀ ⠀⠀ 𐂂  — Mostly Hal jordan , Lloyd garmadon , Papa audacity, Stan Marsh, Jazz  , Ras , The Tick , Ted Kord , Scott summer , Guy Gardner , Prowl , Skyfire , Drift , Rodimus, Booster gold, Spiderman , Sabretooth, or  Eobard thawne. Thats all
 
 ⠀ ⠀ ⠀⠀
 
